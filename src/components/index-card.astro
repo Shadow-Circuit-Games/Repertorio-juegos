@@ -1,0 +1,10 @@
+---
+const {name, href, alt, img} = Astro.props
+---
+
+<div class="cards">
+    <a href={href}>
+        <img src={img} alt={alt}>
+        <h3>{name}</h3>
+    </a>
+</div>
